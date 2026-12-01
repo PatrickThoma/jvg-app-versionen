@@ -11,8 +11,8 @@
     "build": 24,
     "version": "3.3",
     "link": "https://testflight.apple.com/join/ttc527gQ",
-    "neu": "Zellprüfung: Auslöser Bild (ohne SPS) oder SPS-Takt wählbar. Ohne SPS ehrliche Alarmmeldung.",
-    "direkt": "https://raw.githubusercontent.com/PatrickThoma/jvg-app-versionen/main/ipad/42/manifest.plist",
-    "direktBuild": 42
+    "neu": "Update-Installation repariert: Die App sperrt sich während der Installation nicht mehr.",
+    "direkt": "https://raw.githubusercontent.com/PatrickThoma/jvg-app-versionen/main/ipad/43/manifest.plist",
+    "direktBuild": 43
   }
 }
