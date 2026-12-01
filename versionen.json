@@ -3,9 +3,9 @@
     "build": 33,
     "version": "3.0",
     "link": "https://testflight.apple.com/join/UeC6wdwP",
-    "neu": "Update-Installation repariert: Die App sperrt sich während der Installation nicht mehr.",
-    "direkt": "https://raw.githubusercontent.com/PatrickThoma/jvg-app-versionen/main/recorder/38/manifest.plist",
-    "direktBuild": 38
+    "neu": "Update stapelt sich nicht mehr: einmal Jetzt aktualisieren, einmal Installieren.",
+    "direkt": "https://raw.githubusercontent.com/PatrickThoma/jvg-app-versionen/main/recorder/39/manifest.plist",
+    "direktBuild": 39
   },
   "ipad": {
     "build": 24,
