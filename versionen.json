@@ -3,9 +3,9 @@
     "build": 33,
     "version": "3.0",
     "link": "https://testflight.apple.com/join/UeC6wdwP",
-    "neu": "Update einfacher: nach Abbrechen sofort wieder möglich, klare Anzeige, richtige Versionsnummer.",
-    "direkt": "https://raw.githubusercontent.com/PatrickThoma/jvg-app-versionen/main/recorder/41/manifest.plist",
-    "direktBuild": 41
+    "neu": "Update zuverlässiger: Sperre wird vor der Installation sicher gelöst, sonst klare Meldung.",
+    "direkt": "https://raw.githubusercontent.com/PatrickThoma/jvg-app-versionen/main/recorder/42/manifest.plist",
+    "direktBuild": 42
   },
   "ipad": {
     "build": 24,
