@@ -11,8 +11,8 @@
     "build": 24,
     "version": "3.3",
     "link": "https://testflight.apple.com/join/ttc527gQ",
-    "neu": "Update zuverlässiger: Sperre wird vor der Installation sicher gelöst, sonst klare Meldung.",
-    "direkt": "https://raw.githubusercontent.com/PatrickThoma/jvg-app-versionen/main/ipad/47/manifest.plist",
-    "direktBuild": 47
+    "neu": "Neuer Update-Ablauf: Jetzt aktualisieren, nur Installieren tippen, App schließt sich und kommt per Mitteilung zurück.",
+    "direkt": "https://raw.githubusercontent.com/PatrickThoma/jvg-app-versionen/main/ipad/48/manifest.plist",
+    "direktBuild": 48
   }
 }
