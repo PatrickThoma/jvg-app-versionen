@@ -3,9 +3,9 @@
     "build": 33,
     "version": "3.0",
     "link": "https://testflight.apple.com/join/UeC6wdwP",
-    "neu": "Test: Update-Knopf im Zahnrad repariert.",
-    "direkt": "https://raw.githubusercontent.com/PatrickThoma/jvg-app-versionen/main/recorder/44/manifest.plist",
-    "direktBuild": 44
+    "neu": "Test: neuer Update-Ablauf (App schließt sich, Mitteilung, bis 5 Versuche).",
+    "direkt": "https://raw.githubusercontent.com/PatrickThoma/jvg-app-versionen/main/recorder/46/manifest.plist",
+    "direktBuild": 46
   },
   "ipad": {
     "build": 24,
