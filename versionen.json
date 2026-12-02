@@ -3,9 +3,9 @@
     "build": 33,
     "version": "3.0",
     "link": "https://testflight.apple.com/join/UeC6wdwP",
-    "neu": "Einrichtmodus vom iPad: Wasserwaage und Wackeltest auch ohne Automatik.",
-    "direkt": "https://raw.githubusercontent.com/PatrickThoma/jvg-app-versionen/main/recorder/40/manifest.plist",
-    "direktBuild": 40
+    "neu": "Update einfacher: nach Abbrechen sofort wieder möglich, klare Anzeige, richtige Versionsnummer.",
+    "direkt": "https://raw.githubusercontent.com/PatrickThoma/jvg-app-versionen/main/recorder/41/manifest.plist",
+    "direktBuild": 41
   },
   "ipad": {
     "build": 24,
