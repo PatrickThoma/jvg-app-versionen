@@ -11,8 +11,8 @@
     "build": 24,
     "version": "3.3",
     "link": "https://testflight.apple.com/join/ttc527gQ",
-    "neu": "Update einfacher: nach Abbrechen sofort wieder möglich, klare Anzeige, richtige Versionsnummer.",
-    "direkt": "https://raw.githubusercontent.com/PatrickThoma/jvg-app-versionen/main/ipad/46/manifest.plist",
-    "direktBuild": 46
+    "neu": "Update zuverlässiger: Sperre wird vor der Installation sicher gelöst, sonst klare Meldung.",
+    "direkt": "https://raw.githubusercontent.com/PatrickThoma/jvg-app-versionen/main/ipad/47/manifest.plist",
+    "direktBuild": 47
   }
 }
