@@ -11,8 +11,8 @@
     "build": 24,
     "version": "3.3",
     "link": "https://testflight.apple.com/join/ttc527gQ",
-    "neu": "Neu: Standort-Foto je Kamera in der Kachel. Antippen öffnet den Einrichtmodus: Live-Bild grün/rot, KI-Hinweise, Lage, Halter, Wärme, Funk, Strom, dann Platz speichern.",
-    "direkt": "https://raw.githubusercontent.com/PatrickThoma/jvg-app-versionen/main/ipad/45/manifest.plist",
-    "direktBuild": 45
+    "neu": "Update einfacher: nach Abbrechen sofort wieder möglich, klare Anzeige, richtige Versionsnummer.",
+    "direkt": "https://raw.githubusercontent.com/PatrickThoma/jvg-app-versionen/main/ipad/46/manifest.plist",
+    "direktBuild": 46
   }
 }
