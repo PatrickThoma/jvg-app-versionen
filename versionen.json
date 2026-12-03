@@ -11,8 +11,8 @@
     "build": 24,
     "version": "3.3",
     "link": "https://testflight.apple.com/join/ttc527gQ",
-    "neu": "Eingabefeld der KI nicht mehr von der Tastatur verdeckt: Kopf wird beim Schreiben klein, Eingabe rutscht über die Tastatur.",
-    "direkt": "https://raw.githubusercontent.com/PatrickThoma/jvg-app-versionen/main/ipad/49/manifest.plist",
-    "direktBuild": 49
+    "neu": "Zellprüfung neu: iPad entscheidet, Rezepte je Zelltyp, Bereiche Rot/Grün/Blau im Vollbild mit Zoom. Einrichtung je iPhone: Rolle Video oder Vision, Ton an/aus, Erkennungsbereich.",
+    "direkt": "https://raw.githubusercontent.com/PatrickThoma/jvg-app-versionen/main/ipad/50/manifest.plist",
+    "direktBuild": 50
   }
 }
