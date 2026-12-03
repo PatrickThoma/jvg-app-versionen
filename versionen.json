@@ -11,8 +11,8 @@
     "build": 24,
     "version": "3.3",
     "link": "https://testflight.apple.com/join/ttc527gQ",
-    "neu": "Zellprüfung mit Vergleichsbild und Kantenfindung: Kantenausbruch-Grenzen, Lage-Gegenprobe, Übereinstimmung 90 %, Licht-Auswertung mit großer Meldung, nur mit Rolle Vision.",
-    "direkt": "https://raw.githubusercontent.com/PatrickThoma/jvg-app-versionen/main/ipad/53/manifest.plist",
-    "direktBuild": 53
+    "neu": "Videos in die Dropbox: täglich ab 21 Uhr ein Video je Station, Knopf in den Einstellungen, Aufträge aus der Ferne. Lädt nur ohne laufende Aufnahme, setzt nach WLAN-Abbruch fort.",
+    "direkt": "https://raw.githubusercontent.com/PatrickThoma/jvg-app-versionen/main/ipad/54/manifest.plist",
+    "direktBuild": 54
   }
 }
