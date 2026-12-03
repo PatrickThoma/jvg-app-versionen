@@ -11,8 +11,8 @@
     "build": 24,
     "version": "3.3",
     "link": "https://testflight.apple.com/join/ttc527gQ",
-    "neu": "Zellprüfung neu: iPad entscheidet, Rezepte je Zelltyp, Bereiche Rot/Grün/Blau im Vollbild mit Zoom. Einrichtung je iPhone: Rolle Video oder Vision, Ton an/aus, Erkennungsbereich.",
-    "direkt": "https://raw.githubusercontent.com/PatrickThoma/jvg-app-versionen/main/ipad/50/manifest.plist",
-    "direktBuild": 50
+    "neu": "Zellprüfung: Rückmeldung direkt am Referenz-Knopf, erkannte Zelle gelb im Bild, Warnung wenn Rot zu eng oder Zelle nicht in Grün, Uhrzeit deutsch.",
+    "direkt": "https://raw.githubusercontent.com/PatrickThoma/jvg-app-versionen/main/ipad/51/manifest.plist",
+    "direktBuild": 51
   }
 }
