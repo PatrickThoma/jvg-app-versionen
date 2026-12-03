@@ -3,9 +3,9 @@
     "build": 33,
     "version": "3.0",
     "link": "https://testflight.apple.com/join/UeC6wdwP",
-    "neu": "Test: neuer Update-Ablauf (App schließt sich, Mitteilung, bis 5 Versuche).",
-    "direkt": "https://raw.githubusercontent.com/PatrickThoma/jvg-app-versionen/main/recorder/46/manifest.plist",
-    "direktBuild": 46
+    "neu": "Einrichtung vom iPad: Rolle Video oder Vision (Zellprüfung), Ton im Video und Ton-Erkennung getrennt schaltbar, Erkennungsbereich. Zellprüfung meldet sofort ans iPad.",
+    "direkt": "https://raw.githubusercontent.com/PatrickThoma/jvg-app-versionen/main/recorder/47/manifest.plist",
+    "direktBuild": 47
   },
   "ipad": {
     "build": 24,
