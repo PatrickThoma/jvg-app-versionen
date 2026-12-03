@@ -3,9 +3,9 @@
     "build": 33,
     "version": "3.0",
     "link": "https://testflight.apple.com/join/UeC6wdwP",
-    "neu": "Einrichtung vom iPad: Rolle Video oder Vision (Zellprüfung), Ton im Video und Ton-Erkennung getrennt schaltbar, Erkennungsbereich. Zellprüfung meldet sofort ans iPad.",
-    "direkt": "https://raw.githubusercontent.com/PatrickThoma/jvg-app-versionen/main/recorder/47/manifest.plist",
-    "direktBuild": 47
+    "neu": "Zellprüfung mit Vergleichsbild: Grün grob um die Zelle, das iPhone findet sie selbst. Übereinstimmung (Standard 90 %), Licht-Auswertung mit großer Meldung, Blau = Licht-Messfeld.",
+    "direkt": "https://raw.githubusercontent.com/PatrickThoma/jvg-app-versionen/main/recorder/48/manifest.plist",
+    "direktBuild": 48
   },
   "ipad": {
     "build": 24,
