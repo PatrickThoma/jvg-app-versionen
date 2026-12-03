@@ -11,8 +11,8 @@
     "build": 24,
     "version": "3.3",
     "link": "https://testflight.apple.com/join/ttc527gQ",
-    "neu": "Zellprüfung: Rückmeldung direkt am Referenz-Knopf, erkannte Zelle gelb im Bild, Warnung wenn Rot zu eng oder Zelle nicht in Grün, Uhrzeit deutsch.",
-    "direkt": "https://raw.githubusercontent.com/PatrickThoma/jvg-app-versionen/main/ipad/51/manifest.plist",
-    "direktBuild": 51
+    "neu": "Zellprüfung mit Vergleichsbild: Vergleichsbild und gefundene Zelle gelb, Mindest-Übereinstimmung 90 %, Licht-Auswertung nach 100 Prüfungen und täglich, Zellprüfung nur mit Rolle Vision.",
+    "direkt": "https://raw.githubusercontent.com/PatrickThoma/jvg-app-versionen/main/ipad/52/manifest.plist",
+    "direktBuild": 52
   }
 }
