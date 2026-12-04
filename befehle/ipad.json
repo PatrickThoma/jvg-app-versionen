@@ -15,6 +15,12 @@
       "typ": "dropbox_hochladen",
       "datum": "2026-12-04",
       "station": "station1"
+    },
+    {
+      "id": "dropbox-2026-12-04-station1-1796382732",
+      "typ": "dropbox_hochladen",
+      "datum": "2026-12-04",
+      "station": "station1"
     }
   ]
 }
