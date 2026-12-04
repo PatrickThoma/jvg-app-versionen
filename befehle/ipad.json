@@ -1,1 +1,20 @@
-{"befehle":[{"id":"loeschen-2026-11-25","typ":"videos_loeschen","bis":"2026-11-24"},{"id":"loeschen-2026-11-27","typ":"videos_loeschen","bis":"2026-11-26"}]}
+{
+  "befehle": [
+    {
+      "id": "loeschen-2026-11-25",
+      "typ": "videos_loeschen",
+      "bis": "2026-11-24"
+    },
+    {
+      "id": "loeschen-2026-11-27",
+      "typ": "videos_loeschen",
+      "bis": "2026-11-26"
+    },
+    {
+      "id": "dropbox-2026-12-04-station1-1796381488",
+      "typ": "dropbox_hochladen",
+      "datum": "2026-12-04",
+      "station": "station1"
+    }
+  ]
+}
