@@ -3,9 +3,9 @@
     "build": 33,
     "version": "3.0",
     "link": "https://testflight.apple.com/join/UeC6wdwP",
-    "neu": "Zellprüfung: Busbar-Lage wird gemessen (verschoben oder fehlt, auf ca. 0,05 mm).",
-    "direkt": "https://raw.githubusercontent.com/PatrickThoma/jvg-app-versionen/main/recorder/50/manifest.plist",
-    "direktBuild": 50
+    "neu": "Vision-iPhone zeigt am Bildschirm: Zellprüfung läuft, letzte Zelle mit Ergebnis vom iPad, Rahmen blitzt bei jedem Prüffoto.",
+    "direkt": "https://raw.githubusercontent.com/PatrickThoma/jvg-app-versionen/main/recorder/51/manifest.plist",
+    "direktBuild": 51
   },
   "ipad": {
     "build": 24,
