@@ -11,8 +11,8 @@
     "build": 24,
     "version": "3.3",
     "link": "https://testflight.apple.com/join/ttc527gQ",
-    "neu": "Vision nur im Automatikbetrieb, Anzeige Vision-System und Aufnahme-/Restzeit, Prüfbild antippen, Busbar-Grenze, 21 Uhr alle Videos in die Dropbox, Rollenwechsel speichert sofort.",
-    "direkt": "https://raw.githubusercontent.com/PatrickThoma/jvg-app-versionen/main/ipad/56/manifest.plist",
-    "direktBuild": 56
+    "neu": "Startseite: jede Zellprüfung sichtbar (Zelle n gut / Fehler mit Grund), Ergebnis geht auch ans Vision-iPhone.",
+    "direkt": "https://raw.githubusercontent.com/PatrickThoma/jvg-app-versionen/main/ipad/57/manifest.plist",
+    "direktBuild": 57
   }
 }
