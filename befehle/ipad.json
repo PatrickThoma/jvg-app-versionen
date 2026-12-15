@@ -21,6 +21,10 @@
       "typ": "dropbox_hochladen",
       "datum": "2026-12-04",
       "station": "station1"
+    },
+    {
+      "id": "diagnose-1797338265",
+      "typ": "diagnose_senden"
     }
   ]
 }
