@@ -11,8 +11,8 @@
     "build": 24,
     "version": "3.3",
     "link": "https://testflight.apple.com/join/ttc527gQ",
-    "neu": "Diagnose senden ohne Mail-Konto, eigenes iPad-Protokoll (Betriebsart mit Auslöser, Mond, Zellprüfung), KI kennt die Rolle jeder Station (Vision nimmt keine Videos auf).",
-    "direkt": "https://raw.githubusercontent.com/PatrickThoma/jvg-app-versionen/main/ipad/59/manifest.plist",
-    "direktBuild": 59
+    "neu": "Alarm, wenn die Zellprüfung bei laufender Anlage keine Zellen mehr erkennt (Kamera verstellt oder Referenz passt nicht). Protokoll mit richtiger Uhrzeit.",
+    "direkt": "https://raw.githubusercontent.com/PatrickThoma/jvg-app-versionen/main/ipad/60/manifest.plist",
+    "direktBuild": 60
   }
 }
