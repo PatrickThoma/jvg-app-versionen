@@ -11,8 +11,8 @@
     "build": 24,
     "version": "3.3",
     "link": "https://testflight.apple.com/join/ttc527gQ",
-    "neu": "Startseite: jede Zellprüfung sichtbar (Zelle n gut / Fehler mit Grund), Ergebnis geht auch ans Vision-iPhone.",
-    "direkt": "https://raw.githubusercontent.com/PatrickThoma/jvg-app-versionen/main/ipad/57/manifest.plist",
-    "direktBuild": 57
+    "neu": "Mond-Taste schaltet die Automatik aus (wieder an nur mit dem Knopf Automatikbetrieb). Videos werden erst nach der Aufnahme abgeholt. Vibrations-Hinweis nach eingemessenem Normalwert.",
+    "direkt": "https://raw.githubusercontent.com/PatrickThoma/jvg-app-versionen/main/ipad/58/manifest.plist",
+    "direktBuild": 58
   }
 }
