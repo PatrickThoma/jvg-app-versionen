@@ -3,9 +3,9 @@
     "build": 33,
     "version": "3.0",
     "link": "https://testflight.apple.com/join/UeC6wdwP",
-    "neu": "Vision-iPhone zeigt am Bildschirm: Zellprüfung läuft, letzte Zelle mit Ergebnis vom iPad, Rahmen blitzt bei jedem Prüffoto.",
-    "direkt": "https://raw.githubusercontent.com/PatrickThoma/jvg-app-versionen/main/recorder/51/manifest.plist",
-    "direktBuild": 51
+    "neu": "Aufnahme läuft bei Wärme weiter (Stopp erst bei kritisch, ab hoch 60 Bilder/s). Vibration misst den Normalwert der Anlage selbst ein und hält nie eine Aufnahme an.",
+    "direkt": "https://raw.githubusercontent.com/PatrickThoma/jvg-app-versionen/main/recorder/52/manifest.plist",
+    "direktBuild": 52
   },
   "ipad": {
     "build": 24,
