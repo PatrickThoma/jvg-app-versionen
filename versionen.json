@@ -11,8 +11,8 @@
     "build": 24,
     "version": "3.3",
     "link": "https://testflight.apple.com/join/ttc527gQ",
-    "neu": "Alarm, wenn die Zellprüfung bei laufender Anlage keine Zellen mehr erkennt (Kamera verstellt oder Referenz passt nicht). Protokoll mit richtiger Uhrzeit.",
-    "direkt": "https://raw.githubusercontent.com/PatrickThoma/jvg-app-versionen/main/ipad/60/manifest.plist",
-    "direktBuild": 60
+    "neu": "Automatikbetrieb startet sofort: alle iPhones werden beim Knopfdruck geweckt, erste Aufnahme beginnt ohne Wartezeit.",
+    "direkt": "https://raw.githubusercontent.com/PatrickThoma/jvg-app-versionen/main/ipad/61/manifest.plist",
+    "direktBuild": 61
   }
 }
