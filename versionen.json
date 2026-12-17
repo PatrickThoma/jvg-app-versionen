@@ -3,9 +3,9 @@
     "build": 33,
     "version": "3.0",
     "link": "https://testflight.apple.com/join/UeC6wdwP",
-    "neu": "Aufnahme läuft bei Wärme weiter (Stopp erst bei kritisch, ab hoch 60 Bilder/s). Vibration misst den Normalwert der Anlage selbst ein und hält nie eine Aufnahme an.",
-    "direkt": "https://raw.githubusercontent.com/PatrickThoma/jvg-app-versionen/main/recorder/52/manifest.plist",
-    "direktBuild": 52
+    "neu": "Schnellstart: Vision-Kamera wacht beim Einschalten der Zellprüfung sofort auf, erste Aufnahme nach Knopfdruck ohne Wartezeit.",
+    "direkt": "https://raw.githubusercontent.com/PatrickThoma/jvg-app-versionen/main/recorder/53/manifest.plist",
+    "direktBuild": 53
   },
   "ipad": {
     "build": 24,
